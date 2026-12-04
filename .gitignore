@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# regenerated from the PDF by the extraction scripts
+*.bin
+*.pkl
+*.bmp
